@@ -1,0 +1,3 @@
+- [Home](https://github.com/rxtur/BlogEngine.NET/wiki)
+- [Setup](https://github.com/rxtur/BlogEngine.NET/wiki/Setup)
+- [Configuration](https://github.com/rxtur/BlogEngine.NET/wiki/Configuration)
